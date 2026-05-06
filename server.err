@@ -1,0 +1,5 @@
+Watching for file changes with StatReloader
+[05/May/2026 18:31:19] "GET /properties?address=5000+Main+Street+Boston+MA HTTP/1.1" 200 582
+[05/May/2026 18:31:19,426] - Broken pipe from ('127.0.0.1', 62674)
+[05/May/2026 18:31:32] "GET /properties?address=5000+Main+Street+Boston+MA HTTP/1.1" 200 581
+[05/May/2026 18:31:33,320] - Broken pipe from ('127.0.0.1', 62831)
